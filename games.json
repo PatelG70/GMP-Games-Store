@@ -1,12 +1,12 @@
 {
   "studioName": "Golden Multi Projects",
   "schemaVersion": 2,
-  "updatedAtIso": "2026-12-20T20:23:54Z",
+  "updatedAtIso": "2026-12-20T20:25:46Z",
   "supportEmail": "GMProjects70@gmail.com",
   "announcement": {
-    "enabled": false,
-    "title": "",
-    "message": "",
+    "enabled": true,
+    "title": "Testing Announcement",
+    "message": "Publish failed: Resource not accessible by personal access tokenPublish failed: Resource not accessible by personal access token",
     "actionLabel": "",
     "actionUrl": ""
   },
