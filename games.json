@@ -1,0 +1,48 @@
+{
+  "studioName": "Golden Multi Projects",
+  "schemaVersion": 2,
+  "updatedAtIso": "2026-12-20T20:23:00Z",
+  "supportEmail": "GMProjects70@gmail.com",
+  "announcement": {
+    "enabled": false,
+    "title": "",
+    "message": "",
+    "actionLabel": "",
+    "actionUrl": ""
+  },
+  "games": [
+    {
+      "id": "angry_level",
+      "name": "Angry Level",
+      "packageId": "com.gmprojects.angrylevel",
+      "tagline": "Precision trap platformer with 50 handcrafted chambers",
+      "description": "Outsmart hidden spikes, collapsing bridges, polarity shifts, and razor-sharp traps across 5 atmospheric worlds and 50 handcrafted levels.",
+      "category": "Platformer",
+      "versionName": "1.0",
+      "latestVersionCode": 1,
+      "minSupportedVersionCode": 1,
+      "sizeMb": "25 MB",
+      "publishedOnPlayStore": true,
+      "releaseStatus": "PUBLISHED",
+      "releaseDate": "Dec 2026",
+      "ageRating": "3+",
+      "offlinePlay": true,
+      "orientation": "Landscape",
+      "minAndroid": "Android 7.0+",
+      "badge": "FEATURED",
+      "iconUrl": "",
+      "bannerUrl": "",
+      "screenshotUrls": [],
+      "features": [
+        "50 handcrafted trap levels across 5 worlds",
+        "60 FPS precision physics",
+        "100% Offline playable"
+      ],
+      "playStoreUrl": "",
+      "trailerUrl": "",
+      "whatsNew": "50 levels across 5 worlds + integrated GMP Games Store",
+      "visible": true,
+      "sortOrder": 0
+    }
+  ]
+}
