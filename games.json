@@ -1,7 +1,7 @@
 {
   "studioName": "Golden Multi Projects",
   "schemaVersion": 2,
-  "updatedAtIso": "2026-12-20T20:39:37Z",
+  "updatedAtIso": "2026-12-20T20:40:56Z",
   "supportEmail": "GMProjects70@gmail.com",
   "announcement": {
     "enabled": true,
@@ -30,7 +30,7 @@
       "orientation": "Landscape",
       "minAndroid": "Android 7.0+",
       "badge": "FEATURED",
-      "iconUrl": "",
+      "iconUrl": "https://raw.githubusercontent.com/PatelG70/GMP-Games-Store/main/assets/icons/angry_level_1797799241594.png",
       "bannerUrl": "",
       "screenshotUrls": [],
       "features": [
