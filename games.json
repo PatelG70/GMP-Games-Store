@@ -1,7 +1,7 @@
 {
   "studioName": "Golden Multi Projects",
   "schemaVersion": 2,
-  "updatedAtIso": "2026-12-23T16:33:29Z",
+  "updatedAtIso": "2026-12-23T16:40:40Z",
   "supportEmail": "GMProjects70@gmail.com",
   "announcement": {
     "enabled": true,
@@ -46,8 +46,8 @@
     },
     {
       "id": "testing",
-      "name": "Little Ninja",
-      "packageId": "com.gmprojects.littleninja",
+      "name": "Testing",
+      "packageId": "com.gmprojects.",
       "tagline": "",
       "description": "",
       "category": "Arcade",
@@ -68,7 +68,7 @@
       "screenshotUrls": [],
       "features": [],
       "playStoreUrl": "",
-      "trailerUrl": "",
+      "trailerUrl": "https://youtu.be/xixyca7Cn5I?si=v0Qh4WKB9OdHHXA9",
       "whatsNew": "",
       "visible": true,
       "sortOrder": 1
